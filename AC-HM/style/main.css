@@ -1,0 +1,519 @@
+/*html foto*/
+.img1 {
+color: #30CBC2;
+font-family: Inter;
+font-size: 48px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+margin-top:54px;
+margin-left:52px;
+ }
+/*Main web*/
+ .main {
+ 	display:inline-block;
+width: 115px;
+height: 34px;
+color: #4E6FAE;
+font-family: FiraGO;
+font-size: 26px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+	margin-top:66px;
+margin-left:60px;
+vertical-align:baseline;
+ }
+/*News Web*/
+.news {
+display: inline-block;
+color: #8D81FF;
+font-family: FiraGO;
+font-size: 26px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+width: 150px;
+height: 34px;
+vertical-align: baseline;
+margin-top: 66px;
+margin-left: 87px;
+}
+/*Contacts web*/
+.contacts{
+display: inline-block;
+color: #8D81FF;
+font-family: FiraGO;
+font-size: 26px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+width: 133px;
+height: 34px;
+vertical-align: baseline;
+	margin-top:66px;
+margin-left:81px;
+}
+/*26 box foto*/
+.image-container {
+    background: #5012D5;
+    width: 50px;
+height: 50px;
+    margin-top: 44px;
+    margin-left: 52px;
+
+    display: flex;            
+    justify-content: center;  
+    align-items: center;      
+}
+/*26*/
+.six {
+    margin: 0;               
+   color: #84FF81;
+font-family: Helvetica;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 31px;
+height: 34px;
+margin-top:  8px;;
+margin-left: 11px;
+}
+/*may text*/
+.may {
+color: #8D81FF;
+font-family: "BPG Nino Mkhedruli";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 119px;
+height: 34px;
+    margin-top: 18px;
+    margin-left: 52px;
+
+}
+/*ვებ გვერდის სტრუქტურისთვის გამოყენებული კონტენტი*/
+.web {
+	width: 578px;
+height: 34px;
+color: #4E6FAE;
+font-family: "GL Tatishvili Metal";
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+    margin-top:8px;
+    margin-left: 52px;
+
+
+}
+/*First photo*/
+.pic1 {
+	display: inline-block;
+	vertical-align: top;
+	width: 447px;
+height: 280px;
+    margin-top:13px;
+    margin-left: 52px;
+
+}
+/*First text*/
+.text {
+	display: inline-block;
+width: 778px;
+height: 353px;
+color: #4E6FAE;
+font-family: "GL Kirovi";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: 1.4;
+    margin-top:14px;
+    margin-left: 66px;
+    vertical-align: top;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+/* 27 box*/
+.image-container {
+    background: #5012D5;
+    width: 50px;
+    height: 50px;
+    margin-top: 155px;
+    margin-left: 52px;
+
+    display: flex;            
+    justify-content: center;  
+    align-items: center;      
+}
+/* 27 */
+.seven {
+    margin: 0;               
+    color: #84FF81;
+font-family: Helvetica;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 31px;
+height: 34px;
+margin-top: 12px;
+margin-left: 12px;
+}
+/*May*/
+.may2 {
+color: #8D81FF;
+font-family: "BPG Nino Mkhedruli";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 119px;
+height: 34px;
+    margin-top: 23px;
+    margin-left: 52px;
+
+}
+/*ვინ არან და რას აკეთებენ ვებდეველოპერები*/
+.web2 {
+color: #4E6FAE;
+font-family: "GL Tatishvili Metal";
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+width: 466px;
+height: 34px;
+  margin-top: 5px;
+  margin-left: 52px;
+}
+/*Seconed Pic*/
+.photo {
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 14px;
+  margin-left: 52px;
+width: 447px;
+height: 280px;
+}
+
+.hi {
+	display: inline-block;
+color: #4E6FAE;
+font-family: "GL Kirovi";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: 1.4;
+width: 778px;
+height: 280px;
+  margin-top: 14px;
+  margin-left: 66px;
+  vertical-align: top;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  /* 28 box */
+}
+.image-container {
+    background: #5012D5;
+    width: 50px;
+    height: 50px;
+    margin-top: 155px;
+    margin-left: 52px;
+}
+/* 28 */
+.eight {
+    margin: 0;               
+    color: #84FF81;
+    font-family: Helvetica;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 21px;
+    margin-left: 13px;
+}
+/*May*/
+.may3 {
+    margin-top: 22px;
+    margin-left: 52px;
+color: #8D81FF;
+font-family: "BPG Nino Mkhedruli";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 119px;
+height: 34px;
+}
+/*ვებდეველოპმენტის საფუძვლები*/
+.web3 {
+color: #4E6FAE;
+font-family: "GL Tatishvili Metal";
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+width: 584px;
+height: 34px;
+   margin-top: 6px;;
+    margin-left: 52px;
+}
+/*Third Pic*/
+.pic3 {
+  margin-top: 14px;
+  margin-left: 52px;
+width: 447px;
+height: 280px;
+}
+/*Third text*/
+.text3 {
+color: #4E6FAE;
+font-family: "GL Kirovi";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+width: 1021px;
+height: 148px;
+margin-top: 32px;
+margin-left: 52px;
+word-wrap: break-word;
+overflow-wrap: break-word;
+}
+/*Footer*/
+/* Facebook */
+.fb{
+display: inline-block;
+vertical-align: middle;
+width: 50px;
+height: 50px;
+margin-top: 143px;
+margin-left: 52px;
+}
+/*line*/
+.line{
+display: inline-block;
+vertical-align: middle;
+width: 2px;
+height: 48px;
+margin-top: 15px;
+margin-left: 41px;
+}
+/*Youtube*/
+.yt{
+display: inline-block;
+vertical-align: middle;
+	width: 71px;
+height: 49px;
+margin-top: 145px;
+margin-left: 41px;
+}
+/* Footer End */
+
+/*-----------------------------------------------------------------------------------------------------------------
+NEXT PAGE - NEWS PAGE STYLES
+--------------------------------------------------------------------------------------------------------------------*/
+
+/* News page hero image */
+.hero-image {
+    position: relative;
+    margin: 97px 0 0;
+    height: 462px;
+    overflow: hidden;
+}
+
+.img3 {
+    position: absolute;
+    top: 0;
+    left: 194px;
+    width: 1052px;
+    height: 462px;
+    max-width: none;
+    object-fit: cover;
+}
+
+/* to keep image fixed while scrolling */
+.hero-image.fixed .img3 {
+    position: fixed;
+    top: 97px;
+    left: 194px;
+}
+
+/* News page title section container */
+.title-row {
+  padding: 120px 0 0 194px;
+  max-width: 1200px;
+}
+
+.title-row .title-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* News page title text */
+.p {
+  color: #4E6FAE;
+  font-family: FiraGO;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Small decorative line in title */
+.smallline {
+  width: 2px;
+  height: 24px;
+  margin: 0;
+}
+
+/* News page subtitle */
+.siaxle {
+  color: #4E6FAE;
+  font-family: FiraGO;
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* News cards container */
+.cards {
+  display: flex;
+  gap: 40px;
+  margin: 40px auto;
+  max-width: 1200px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Individual news card */
+.card {
+  width: 500px;
+  height: 192px;
+  background: #F4F4F4;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* News card icon */
+.icon {
+  width: 80px;
+  flex-shrink: 0;
+}
+
+/* Hero image container */
+.hero-image {
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* News card text content */
+.text h2 {
+  color: #3F4145;
+  font-family: Roboto;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin: 0;
+  margin-top: 50px;
+  vertical-align: top;
+  width: 307px;
+}
+
+.text p {
+  width: 335px;
+  height: 95px;
+  color: #7E8898;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 50px;
+}
+
+/* Social media icons in footer */
+.fb{
+width: 50px;
+height: 50px;
+margin-top:91px;
+margin-left:194px;
+}
+
+.line{
+width: 2px;
+height: 48px;
+margin-top:93px;
+margin-left:41px;
+}
+
+.yt{
+    width: 71px;
+height: 49px;
+margin-top:93px;
+margin-left:41px;
+}
+
+/* Image container for positioning */
+.image-container {
+    position: relative;
+}
+
+/* Background rectangle for news page */
+.rectengale7 {
+    width: 1660px;
+    height: 735px;
+    margin-top:43px;
+    margin-left:1px;
+}
+
+.overlay-text {
+    position: absolute;
+    font-family: Helvetica Neue;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+    top: 100px;   
+    left: 100px;  
+    color: #4a6fa5;
+    font-size: 24px;
+    margin-top:150px;
+    margin-left:45px;
+      width: 474px;
+      height: 34px;
+      
+opacity: 1;
+
+}
+
+.fb{
+
+width: 50px;
+height: 50px;
+margin-top:91px;
+margin-left:194px;
+}
+
+.line{
+
+width: 2px;
+height: 48px;
+margin-top:93px;
+margin-left:41px;
+}
+
+.yt{
+
+    width: 71px;
+height: 49px;
+margin-top:93px;
+margin-left:41px;
+
+}
